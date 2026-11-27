@@ -24,6 +24,8 @@ Real-time dual-hand gesture-to-voice application built with Python, MediaPipe, O
 
 Time-series case study using an ARIMA(0,2,1) model in R, with residual validation through a Ljung-Box test and a comparison of traditional and cryptocurrency asset behavior.
 
+[View case-study repository](https://github.com/aisukolt/arima-bbca-bitcoin-case-study)
+
 > Portfolio case study. The original scripts and data are not currently published.
 
 <img src="assets/arima-forecasting.png" alt="ARIMA forecasting case study" width="900">
@@ -31,6 +33,8 @@ Time-series case study using an ARIMA(0,2,1) model in R, with residual validatio
 ### Predictive Modeling of Health Biomarkers
 
 Team project for a Mathematical Modeling course. The study explored biological versus chronological age using a large health dataset, predictive models, performance evaluation, and feature-importance analysis.
+
+[View case-study repository](https://github.com/aisukolt/health-biomarker-modeling-case-study)
 
 > Team-project case study. Code and raw data are not publicly distributed; results shown here come from the project presentation.
 
