@@ -4,6 +4,14 @@ Mathematics undergraduate at Institut Teknologi Bandung, interested in quantitat
 
 ## Selected projects
 
+### TrafficFlowBench — 2026 IEEE Big Data Cup
+
+Four-task traffic-flow competition project covering state reconstruction, queue detection, physics consistency, and origin-destination estimation. The best reported Public Leaderboard score was **0.86571**; a final Private Leaderboard score has not been verified.
+
+My project work included auditing all 9,688 released files, training an 83-feature LightGBM model for ongoing queues, screening alternatives on local holdouts, and validating the 6,980,503-row submission. The state and queue-onset components use credited public checkpoints; the repository documents the methods, provenance, and limitations.
+
+[View solution repository](https://github.com/aisukolt/trafficflowbench-solution) · [View competition](https://www.kaggle.com/competitions/2026-ieee-big-data-traffic-flow-bench)
+
 ### Neural SDE Market Scenario Generation
 
 Experimental scenario generation for IDX equities and crypto assets using GBM, Heston, and Neural SDE models. The work covers data diagnostics, Euler-Maruyama simulation, model calibration, distributional evaluation, and portfolio-risk analysis.
@@ -42,7 +50,7 @@ Team project for a Mathematical Modeling course. The study explored biological v
 
 ## Tools
 
-Python, R, PyTorch, pandas, NumPy, SciPy, scikit-learn, MediaPipe, OpenCV, statistical modeling, time-series analysis, and data visualization.
+Python, R, PyTorch, LightGBM, CatBoost, pandas, NumPy, SciPy, scikit-learn, MediaPipe, OpenCV, statistical modeling, time-series analysis, and data visualization.
 
 ## Current focus
 
